@@ -1,6 +1,6 @@
 print("nested_if")
 
-attendance = (input("Enter your attendance percentage"))
+attendance = float(input("Enter your attendance percentage"))
 fees_paid = input(" paid exam fees? (yes/no): ")
 
 if attendance >= 75:
@@ -10,6 +10,8 @@ if attendance >= 75:
         print("You are not eligible your exam fees not paid.")
 else:
     print("You are not eligible your attendance is under 75%.")
+
+print("="*20)
 
 username = input("enter your username")
 password = input("enter your password")
@@ -75,3 +77,14 @@ if username == "admin":
         print("Incorrect Password")
 else:
     print("Invalid Username")
+
+
+
+marks = int(input("enter the marks:-"))
+if marks > 0 or marks < 100:
+    print("invalid marks")
+elif marks >= 40:
+    print("pass")
+else:
+    print("fail")
+
