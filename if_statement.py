@@ -34,8 +34,6 @@ if stock >= 10:
 
 print("-----------------")
 
-
-
 user_age = int(input("enter your age"))
 if user_age >= 18:
         print("user age is greater to 18")
